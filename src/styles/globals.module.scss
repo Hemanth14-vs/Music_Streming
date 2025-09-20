@@ -1,0 +1,13 @@
+:root {
+  --bg: #071021;
+  --surface: #0b1a28;
+  --text: #e6eef3;
+  --muted: #9aa7b2;
+  --accent: #6C5CE7;
+  --radius: 8px;
+}
+
+* { box-sizing: border-box; }
+html,body,#root { height:100%; margin:0; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: var(--bg); color: var(--text); }
+a { color: var(--muted); text-decoration: none; }
+button { font-family: inherit; }
